@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mentora - An educational ai powered webpage for all college students" />
+  <title>Mentora| AI powered educational platform</title>
+  
+  <!-- HTML --
+  <!-- favicons -->
+  <link rel="icon" href="/owl.png" type="image/png" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- tailwind css-->
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <!-- font awesome icon-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <!-- load faster  -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com"crossorigin/>
+  <!-- swiper.js -->
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+</head>
+
+<body class="h-screen">
+  <div class="ai">
+  <a href="ai.html"class="flex justify-center items-center"><i class="fas fa-robot icon"></i></a>
+  </div>
+  <header class="p-2 flex">
+    <div class="head">
+    <i class="fas fa-graduation-cap text-2xl icon"></i>
+     <h1 class="text-2xl inline-block ">Mentora</h1>
+    </div>
+    <div>
+    <i class="fas fa-user icon"id="user"></i>
+    <i class="fas fa-bars icon"id="nav-toggler"></i>
+    <i class="fas fa-close icon "id="close"></i>
+    </div>
+  </header>
+  <div id="navigation"class="float-right  fixed right-0 flex justify-center items-center w-full">
+    <div class="flex justify-center items-center w-full">
+      <ul class="w-full flex justify-cener items-center">
+       <li><a href="#hero">Home <i class="fas fa-home"></i></a></li>
+        <li><a href="#courses">Courses <i class="fas fa-book"></i></a></li>
+        <li><a href="#">Community <i class="fas fa-globe"></i></a></li>
+        <li><a href="#">About<i class="fas fa-info-circle"></i></a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- hero section -->
+  <section class="hero-container overflow-hidden pt-4"id="hero">
+    <div class="hero grid grid-cols-1 p-4 gap-2 sm:grid-cols-2">
+    <div class="hero-info">
+    <h1 class="pt-4 text-xl sm:block">Guiding Minds, Shaping Future...</h1>
+    <p class="mb-4">An AI-Powered platform helping students master concepts,build roadmaps,and unlock their potential - one smart decision at a time.</p>
+    <a href="#" class="link">Get started <i class="fas fa-compass"></i></a>
+    <a href="ai.html" class="link">Try AI Mentor <i class="fas fa-robot"></i></a>
+    </div>
+    <div class="robot-container grid grid-cols-2">
+      <div class="welcome-msg flex justify-center items-center text-center mt-16">
+        <p id="scramble"></p>
+      </div>
+      <spline-viewer class="robot" url="https://prod.spline.design/D4DO7bQ0TV3nXYDP/scene.splinecode"></spline-viewer>
+    </div>
+    <!--<div class="hero-svg">
+    <img src="/undraw_reading-a-book_4cap.svg" class="float-left mt-4"alt="hero image" />
+    </div>-->
+    </div>
+  </section>
+  <section class="about p-4">
+    <h1 class="text-xl">The Mentora Difference <i class="fas fa-book-open icon"></i></h1>
+    <p class="text-center">Mentora is an AI-powered educational platform designed to transform the way students learn. We leverage intelligent algorithms to deliver personalized learning experiences, real-time assessments, and guided concept mastery. From interactive roadmaps to smart mentoring tools, Mentora empowers learners to reach their full academic potential — one intelligent decision at a time.</p>
+    <h1>We offer:</h1>
+    <ul class="pl-4">
+      <li>Personalized AI learning path</li>
+      <li>Weekly progress analytics</li>
+      <li>Adaptive assessment</li>
+      <li>Live chat with AI tutors.</li>
+      <li>Community and peer groups</li>
+    </ul>
+  </section>
+  <!-- course -->
+ 
+ 
+ <section class="courses"id="courses">
+   <h1 class="text-center text-2xl">Popular Courses</h1>
+   <div class="course grid grid-cols-1 p-4">
+    <div class="course-card">
+     <div class="course-img">
+      <img src="/course1.jpg" alt="" />
+     </div>
+     <div class="course-icon flex" >
+       <span id="heart">
+        <i class="fas fa-heart icon"></i>
+       </span>
+       <span>
+        <i class="fas fa-eye icon"></i>
+       </span>
+     </div>
+   </div>
+    <div class="course-card">
+     <div class="course-img">
+      <img src="/course2.jpg" alt="" />
+     </div>
+     <div class="course-icon flex" >
+       <span id="heart">
+        <i class="fas fa-heart icon"></i>
+       </span>
+       <span>
+        <a href="spanish.html"><i class="fas fa-eye icon"></i></a>
+       </span>
+     </div>
+   </div>
+   <div class="course-card">
+    <div class="course-img">
+    <img src="/course3.jpg" alt="" />
+    </div>
+    <div class="course-icon flex" >
+      <span id="heart">
+      <i class="fas fa-heart icon"></i>
+      </span>
+      <span>
+      <a href="spanish.html"><i class="fas fa-eye icon"></i></a>
+      </span>
+    </div>
+    </div>
+  </div>
+ </section>
+ <section class="testimonials">
+   <h1 class="text-center">Testimonials</h1>
+   <div class="testimonial grid grid-cols-1">
+     <div class="testimonial-card p-4">
+       <div class="testimonial-image">
+         <i class="fas fa-user"></i>
+       </div>
+       <div class="testimonial-note">
+         It's a pleasure to learn from Mentora,a perfect and cool space to learn and grow each day.
+       </div>
+     </div>
+    <div class="testimonial-card p-4">
+       <div class="testimonial-image">
+         <i class="fas fa-user"></i>
+       </div>
+       <div class="testimonial-note">
+         It's a pleasure to learn from Mentora,a perfect and cool space to learn and grow each day.
+       </div>
+     </div>
+
+   </div>
+ </section>
+ <section class="demos p-8">
+   <div class="demo grid grid-cols-2 gap-4">
+     <div class="demo-text flex justify-center items-center">
+      <p>Try out Mentora AI now!!!
+      <a href="ai.html" class="block link mt-4">Chat AI</a>
+      </p>
+     </div>
+    <div class="demo-image">
+       <img src="/demo.png" alt="" />
+     </div>
+   </div>
+ </section>
+ 
+  <!-- Project -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.77/build/spline-viewer.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
